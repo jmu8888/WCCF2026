@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第24届华盛顿中国文化节 · 总结庆功会流程</title>
+<style>
+  :root{
+    --red:#a3121b; --red-deep:#6e0a10; --gold:#e8c26a; --gold-light:#f7e3a8;
+    --paper:#fff8ec; --ink:#3b1a12; --muted:#8a5a44;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif;
+    color:var(--ink); line-height:1.65;
+    background:var(--red-deep);
+    background-image:
+      radial-gradient(circle at 20% 0%, rgba(232,194,106,.18), transparent 45%),
+      radial-gradient(circle at 100% 30%, rgba(232,194,106,.10), transparent 40%),
+      linear-gradient(180deg,#8d0f17 0%, #5c070c 100%);
+    min-height:100vh;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+  header{
+    text-align:center; color:var(--gold-light);
+    padding:44px 12px 28px; position:relative;
+  }
+  .seal{
+    display:inline-block; width:64px; height:64px; line-height:60px;
+    border:2px solid var(--gold); border-radius:50%;
+    font-size:30px; color:var(--gold); margin-bottom:14px;
+    box-shadow:0 0 0 5px rgba(232,194,106,.15);
+    font-family:"STKaiti","KaiTi","Kaiti SC",serif;
+  }
+  .edition{letter-spacing:.3em; font-size:15px; color:var(--gold); margin:0}
+  h1{
+    margin:8px 0 6px; font-size:clamp(28px,7vw,44px); letter-spacing:.12em;
+    color:#ffe9b0; text-shadow:0 2px 0 rgba(0,0,0,.25);
+    font-family:"STKaiti","KaiTi","Kaiti SC","Noto Serif SC",serif;
+  }
+  .sub{margin:0; font-size:15px; opacity:.9}
+  .divider{
+    width:180px; height:12px; margin:18px auto 0;
+    background:
+      linear-gradient(90deg,transparent,var(--gold) 30%,var(--gold) 70%,transparent) center/100% 1px no-repeat;
+    position:relative;
+  }
+  .divider::after{
+    content:""; position:absolute; left:50%; top:50%; width:10px; height:10px;
+    background:var(--gold); transform:translate(-50%,-50%) rotate(45deg);
+  }
+  .card{
+    background:var(--paper); border-radius:14px; margin:18px 0;
+    border:1px solid var(--gold); position:relative; overflow:hidden;
+    box-shadow:0 10px 24px rgba(0,0,0,.25);
+  }
+  .card::before{
+    content:""; position:absolute; inset:5px; border:1px solid rgba(163,18,27,.18);
+    border-radius:10px; pointer-events:none;
+  }
+  .card-head{
+    display:flex; align-items:center; gap:12px; padding:16px 18px 8px;
+  }
+  .num{
+    flex:none; width:40px; height:40px; border-radius:50%;
+    background:var(--red); color:var(--gold-light);
+    display:flex; align-items:center; justify-content:center;
+    font-size:18px; font-weight:700; border:2px solid var(--gold);
+    font-family:"STKaiti","KaiTi","Kaiti SC",serif;
+  }
+  .card-head h2{margin:0; font-size:20px; color:var(--red); letter-spacing:.04em}
+  .meta{display:flex; flex-wrap:wrap; gap:6px; margin-top:4px}
+  .tag{
+    font-size:13px; padding:1px 10px; border-radius:999px;
+    background:#fbe9c4; color:#7a3d10; border:1px solid #e9cf8f; white-space:nowrap;
+  }
+  .tag.time{background:var(--red); color:#fff3d0; border-color:var(--red)}
+  .card-body{padding:4px 22px 18px 70px}
+  ul{margin:4px 0; padding-left:1.1em}
+  li{margin:4px 0}
+  li::marker{color:var(--red)}
+  .note{color:var(--muted); font-size:15px; margin:6px 0 10px}
+  .chips{display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 14px}
+  .chip{
+    font-size:14px; padding:2px 10px; border-radius:6px;
+    background:#fff; border:1px solid var(--gold); color:var(--red-deep);
+  }
+  h3{font-size:16px; color:var(--red); margin:14px 0 8px; letter-spacing:.06em}
+  .leaders{
+    list-style:none; padding:0; margin:0;
+    display:grid; grid-template-columns:1fr 1fr; gap:8px;
+  }
+  .leaders li{
+    margin:0; display:flex; gap:10px; align-items:flex-start;
+    background:#fff; border:1px solid #efd9a6; border-radius:8px; padding:8px 10px;
+  }
+  .leaders .i{
+    flex:none; min-width:24px; height:24px; border-radius:6px; font-size:12px;
+    background:var(--red); color:#fff3d0; display:flex; align-items:center; justify-content:center;
+    font-weight:700; margin-top:2px;
+  }
+  .leaders .g{font-size:13px; color:var(--muted); display:block; line-height:1.4}
+  .leaders .n{font-weight:700; color:var(--ink); font-size:16px; line-height:1.4}
+  .leaders li.wide{grid-column:1 / -1}
+  footer{text-align:center; color:var(--gold); font-size:13px; opacity:.85; margin-top:28px; letter-spacing:.1em}
+  @media (max-width:520px){
+    .card-body{padding:4px 16px 16px 18px}
+    .leaders{grid-template-columns:1fr; gap:5px}
+    .leaders li{padding:6px 10px; align-items:center}
+    .leaders li > span:last-child{display:flex; justify-content:space-between; gap:10px; width:100%; align-items:baseline}
+    .leaders .g{font-size:14px; white-space:nowrap}
+    .leaders .n{text-align:right}
+    .leaders .i{margin-top:0}
+    .card-head h2{font-size:18px}
+  }
+  @media print{
+    body{background:#fff}
+    header{color:var(--red)} h1{color:var(--red); text-shadow:none}
+    .edition,.seal,footer{color:var(--red)} .seal{border-color:var(--red)}
+    .card{box-shadow:none; break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal">庆</div>
+    <p class="edition">第二十四届华盛顿中国文化节</p>
+    <h1>总结庆功会</h1>
+    <p class="sub">活动流程</p>
+    <div class="divider"></div>
+  </header>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">一</div>
+      <div><h2>会前准备</h2><div class="meta"><span class="tag time">开场前 30 分钟</span></div></div>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li>现场调试 PPT 与音响设备</li>
+        <li>来宾签到，领取纪念品</li>
+        <li>暖场播放视频《开幕式》《演出》</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">二</div>
+      <div><h2>开场</h2><div class="meta"><span class="tag time">5:00 – 5:10</span><span class="tag">10 分钟</span></div></div>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li>播放开场引导片</li>
+        <li>主持人致开场白</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">三</div>
+      <div><h2>致辞</h2><div class="meta"><span class="tag time">5:10 – 5:20</span><span class="tag">10 分钟</span></div></div>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li>组委会主席徐江致辞（PPT）</li>
+        <li>嘉宾代表致辞（使领馆、赞助单位等）</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">四</div>
+      <div><h2>总结会 · 各小组工作总结</h2><div class="meta"><span class="tag time">5:20 – 6:00</span><span class="tag">约 40 分钟</span></div></div>
+    </div>
+    <div class="card-body">
+      <p class="note">各版块回顾</p>
+      <div class="chips">
+        <span class="chip">场地搭建</span><span class="chip">赞助</span><span class="chip">开幕式</span>
+        <span class="chip">演出</span><span class="chip">美食</span><span class="chip">文化展示</span>
+      </div>
+      <h3>各小组负责人</h3>
+      <ol class="leaders">
+        <li><span class="i">1</span><span><span class="g">第一舞台</span><span class="n">廖伟</span></span></li>
+        <li><span class="i">2</span><span><span class="g">第二舞台与互动</span><span class="n">张乐</span></span></li>
+        <li><span class="i">3</span><span><span class="g">宣传组</span><span class="n">黄静</span></span></li>
+        <li><span class="i">4</span><span><span class="g">视觉设计、绘画互动</span><span class="n">叶承曦</span></span></li>
+        <li><span class="i">5</span><span><span class="g">许可申报组</span><span class="n">肖水根</span></span></li>
+        <li><span class="i">6</span><span><span class="g">开幕庆典、摊位招商组</span><span class="n">夏祥波</span></span></li>
+        <li><span class="i">7</span><span><span class="g">嘉宾接待组</span><span class="n">李民</span></span></li>
+        <li><span class="i">8</span><span><span class="g">财务组</span><span class="n">刘胜</span></span></li>
+        <li><span class="i">9</span><span><span class="g">美食组</span><span class="n">王博</span></span></li>
+        <li><span class="i">10</span><span><span class="g">赞助筹款组</span><span class="n">李卉</span></span></li>
+        <li><span class="i">11</span><span><span class="g">海外招商组</span><span class="n">李传明</span></span></li>
+        <li><span class="i">12</span><span><span class="g">摄影摄像组</span><span class="n">李菲</span></span></li>
+        <li><span class="i">13</span><span><span class="g">技术组</span><span class="n">徐洪庆</span></span></li>
+        <li><span class="i">14</span><span><span class="g">工程组</span><span class="n">许纲</span></span></li>
+        <li><span class="i">15</span><span><span class="g">后勤组</span><span class="n">蔡春生</span></span></li>
+        <li><span class="i">16</span><span><span class="g">安保组</span><span class="n">杨修竹</span></span></li>
+        <li><span class="i">17</span><span><span class="g">义工组</span><span class="n">缪传奇</span></span></li>
+        <li class="wide"><span class="i">18</span><span><span class="g">文化体验</span><span class="n">苏丽娟（希望）、李晓（美中）、田晶（哈维）</span></span></li>
+        <li><span class="i">19</span><span><span class="g">作文比赛</span><span class="n">李峰</span></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">五</div>
+      <div><h2>特别致谢</h2><div class="meta"><span class="tag">约 2 分钟</span></div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">六</div>
+      <div><h2>全体合影</h2></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">七</div>
+      <div><h2>主持人致结束语</h2></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="num">八</div>
+      <div><h2>庆功联欢</h2><div class="meta"><span class="tag">约 50 分钟</span></div></div>
+    </div>
+    <div class="card-body">
+      <ul>
+        <li>庆功晚宴</li>
+        <li>文艺表演，穿插抽奖环节</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>第24届华盛顿中国文化节 · 总结庆功会</footer>
+</div>
+</body>
+</html>
